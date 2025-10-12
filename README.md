@@ -1,4 +1,4 @@
-# Assignment 1
+# 程式編寫基礎 Assignment 1
 
 學生名稱：XU JIAXIN
 
