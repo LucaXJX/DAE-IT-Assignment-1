@@ -1,5 +1,7 @@
 # 程式編寫基礎 Assignment 1
 
+# 聚餐分帳計算核心 (Computation Core)
+
 學生名稱：XU JIAXIN
 
 ## 使用說明
